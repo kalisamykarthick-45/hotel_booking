@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Resorts — Premium Luxury Stay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">AURUM</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+                <span class="brand-icon"><i class="fas fa-gem"></i></span>
+                <span class="brand-text">AURUM<span class="brand-sub">RESORTS</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dining">Dining</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#facilities">Facilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <a href="#booking" class="btn-book-nav">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-slide" style="background-image: url('https://picsum.photos/seed/resort-luxury/1920/1080.jpg')"></div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background-image: url('https://picsum.photos/seed/treehouse-resort/1920/1080.jpg')"></div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background-image: url('https://picsum.photos/seed/beach-villa/1920/1080.jpg')"></div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background-image: url('https://picsum.photos/seed/mountain-resort/1920/1080.jpg')"></div>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <p class="hero-subtitle animate-hero" data-delay="0"><i class="fas fa-star"></i> 5-Star Luxury Experience <i class="fas fa-star"></i></p>
+                    <h1 class="hero-title animate-hero" data-delay="200">Escape to <span class="text-gold">Paradise</span></h1>
+                    <p class="hero-desc animate-hero" data-delay="400">Discover the perfect blend of nature and luxury at Aurum Resorts — where every moment becomes an unforgettable memory.</p>
+                </div>
+
+                <!-- Search Booking Form -->
+                <div class="search-form-wrapper animate-hero" data-delay="600">
+                    <form class="search-booking-form" id="heroSearchForm">
+                        <div class="search-row">
+                            <div class="search-field">
+                                <label><i class="fas fa-calendar-check"></i> Check-in</label>
+                                <input type="date" class="form-control" id="heroCheckIn" required>
+                            </div>
+                            <div class="search-field">
+                                <label><i class="fas fa-calendar-times"></i> Check-out</label>
+                                <input type="date" class="form-control" id="heroCheckOut" required>
+                            </div>
+                            <div class="search-field">
+                                <label><i class="fas fa-user-friends"></i> Guests</label>
+                                <select class="form-select" id="heroGuests">
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                    <option>5+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="search-field">
+                                <label><i class="fas fa-bed"></i> Room Type</label>
+                                <select class="form-select" id="heroRoomType">
+                                    <option value="treehouse">Tree House</option>
+                                    <option value="luxury">Luxury Room</option>
+                                    <option value="cottage">Cottage Stay</option>
+                                    <option value="beachview">Beach View</option>
+                                    <option value="honeymoon">Honeymoon Suite</option>
+                                    <option value="family">Family Villa</option>
+                                </select>
+                            </div>
+                            <div class="search-field search-btn-field">
+                                <button type="submit" class="btn-search">
+                                    <i class="fas fa-search"></i> Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse"><div class="wheel"></div></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- Room Categories Section -->
+    <section id="rooms" class="section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">Accommodations</p>
+                <h2 class="section-title">Our <span class="text-gold">Premium</span> Rooms</h2>
+                <p class="section-desc">Choose from our handpicked selection of luxurious stays, each designed to offer an unparalleled experience in the heart of nature.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="room-filters scroll-reveal" style="text-align:center; margin-bottom:40px;">
+                <button class="filter-btn active" data-filter="all">All Rooms</button>
+                <button class="filter-btn" data-filter="treehouse">Tree House</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+                <button class="filter-btn" data-filter="cottage">Cottage</button>
+                <button class="filter-btn" data-filter="beachview">Beach View</button>
+                <button class="filter-btn" data-filter="honeymoon">Honeymoon</button>
+                <button class="filter-btn" data-filter="family">Family Villa</button>
+            </div>
+
+            <div class="row g-4" id="roomsGrid">
+                <!-- Tree House -->
+                <div class="col-lg-4 col-md-6 room-item" data-category="treehouse">
+                    <div class="room-card glass-card scroll-reveal">
+                        <div class="room-img-wrap">
+                            <img src="https://picsum.photos/seed/treehouse-room/600/400.jpg" alt="Tree House Room">
+                            <div class="room-badge">Popular</div>
+                            <div class="room-price"><span>₹4,999</span>/night</div>
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-name">Tree House Room</h3>
+                            <div class="room-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <span>4.8 (124 reviews)</span>
+                            </div>
+                            <div class="room-meta">
+                                <span><i class="fas fa-expand-arrows-alt"></i> 45 m²</span>
+                                <span><i class="fas fa-mountain"></i> Forest View</span>
+                                <span><i class="fas fa-user"></i> 2 Guests</span>
+                            </div>
+                            <div class="room-facilities">
+                                <span title="WiFi"><i class="fas fa-wifi"></i></span>
+                                <span title="AC"><i class="fas fa-snowflake"></i></span>
+                                <span title="Hot Tub"><i class="fas fa-hot-tub"></i></span>
+                                <span title="Room Service"><i class="fas fa-concierge-bell"></i></span>
+                                <span title="Balcony"><i class="fas fa-door-open"></i></span>
+                            </div>
+                            <a href="#booking" class="btn-room-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Luxury Room -->
+                <div class="col-lg-4 col-md-6 room-item" data-category="luxury">
+                    <div class="room-card glass-card scroll-reveal">
+                        <div class="room-img-wrap">
+                            <img src="https://picsum.photos/seed/luxury-room/600/400.jpg" alt="Luxury Room">
+                            <div class="room-badge premium">Premium</div>
+                            <div class="room-price"><span>₹6,499</span>/night</div>
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-name">Luxury Room</h3>
+                            <div class="room-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <span>5.0 (89 reviews)</span>
+                            </div>
+                            <div class="room-meta">
+                                <span><i class="fas fa-expand-arrows-alt"></i> 60 m²</span>
+                                <span><i class="fas fa-mountain"></i> Garden View</span>
+                                <span><i class="fas fa-user"></i> 2 Guests</span>
+                            </div>
+                            <div class="room-facilities">
+                                <span title="WiFi"><i class="fas fa-wifi"></i></span>
+                                <span title="AC"><i class="fas fa-snowflake"></i></span>
+                                <span title="Mini Bar"><i class="fas fa-glass-martini-alt"></i></span>
+                                <span title="Spa"><i class="fas fa-spa"></i></span>
+                                <span title="TV"><i class="fas fa-tv"></i></span>
+                            </div>
+                            <a href="#booking" class="btn-room-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cottage Stay -->
+                <div class="col-lg-4 col-md-6 room-item" data-category="cottage">
+                    <div class="room-card glass-card scroll-reveal">
+                        <div class="room-img-wrap">
+                            <img src="https://picsum.photos/seed/cottage-stay/600/400.jpg" alt="Cottage Stay">
+                            <div class="room-price"><span>₹3,799</span>/night</div>
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-name">Cottage Stay</h3>
+                            <div class="room-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                <span>4.3 (67 reviews)</span>
+                            </div>
+                            <div class="room-meta">
+                                <span><i class="fas fa-expand-arrows-alt"></i> 55 m²</span>
+                                <span><i class="fas fa-tree"></i> Nature View</span>
+                                <span><i class="fas fa-user"></i> 3 Guests</span>
+                            </div>
+                            <div class="room-facilities">
+                                <span title="WiFi"><i class="fas fa-wifi"></i></span>
+                                <span title="AC"><i class="fas fa-snowflake"></i></span>
+                                <span title="Fireplace"><i class="fas fa-fire"></i></span>
+                                <span title="Kitchen"><i class="fas fa-utensils"></i></span>
+                                <span title="Garden"><i class="fas fa-leaf"></i></span>
+                            </div>
+                            <a href="#booking" class="btn-room-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beach View -->
+                <div class="col-lg-4 col-md-6 room-item" data-category="beachview">
+                    <div class="room-card glass-card scroll-reveal">
+                        <div class="room-img-wrap">
+                            <img src="https://picsum.photos/seed/beach-room/600/400.jpg" alt="Beach View Room">
+                            <div class="room-badge">Best Seller</div>
+                            <div class="room-price"><span>₹7,999</span>/night</div>
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-name">Beach View Room</h3>
+                            <div class="room-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <span>4.9 (156 reviews)</span>
+                            </div>
+                            <div class="room-meta">
+                                <span><i class="fas fa-expand-arrows-alt"></i> 65 m²</span>
+                                <span><i class="fas fa-water"></i> Ocean View</span>
+                                <span><i class="fas fa-user"></i> 2 Guests</span>
+                            </div>
+                            <div class="room-facilities">
+                                <span title="WiFi"><i class="fas fa-wifi"></i></span>
+                                <span title="AC"><i class="fas fa-snowflake"></i></span>
+                                <span title="Pool"><i class="fas fa-swimming-pool"></i></span>
+                                <span title="Balcony"><i class="fas fa-umbrella-beach"></i></span>
+                                <span title="Bar"><i class="fas fa-glass-martini-alt"></i></span>
+                            </div>
+                            <a href="#booking" class="btn-room-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honeymoon Suite -->
+                <div class="col-lg-4 col-md-6 room-item" data-category="honeymoon">
+                    <div class="room-card glass-card scroll-reveal">
+                        <div class="room-img-wrap">
+                            <img src="https://picsum.photos/seed/honeymoon-suite/600/400.jpg" alt="Honeymoon Suite">
+                            <div class="room-badge premium">Exclusive</div>
+                            <div class="room-price"><span>₹9,999</span>/night</div>
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-name">Honeymoon Suite</h3>
+                            <div class="room-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <span>5.0 (203 reviews)</span>
+                            </div>
+                            <div class="room-meta">
+                                <span><i class="fas fa-expand-arrows-alt"></i> 80 m²</span>
+                                <span><i class="fas fa-heart"></i> Private Deck</span>
+                                <span><i class="fas fa-user"></i> 2 Guests</span>
+                            </div>
+                            <div class="room-facilities">
+                                <span title="WiFi"><i class="fas fa-wifi"></i></span>
+                                <span title="AC"><i class="fas fa-snowflake"></i></span>
+                                <span title="Jacuzzi"><i class="fas fa-hot-tub"></i></span>
+                                <span title="Spa"><i class="fas fa-spa"></i></span>
+                                <span title="Champagne"><i class="fas fa-wine-glass-alt"></i></span>
+                            </div>
+                            <a href="#booking" class="btn-room-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Villa -->
+                <div class="col-lg-4 col-md-6 room-item" data-category="family">
+                    <div class="room-card glass-card scroll-reveal">
+                        <div class="room-img-wrap">
+                            <img src="https://picsum.photos/seed/family-villa/600/400.jpg" alt="Family Villa">
+                            <div class="room-price"><span>₹12,499</span>/night</div>
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-name">Family Villa</h3>
+                            <div class="room-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <span>4.7 (91 reviews)</span>
+                            </div>
+                            <div class="room-meta">
+                                <span><i class="fas fa-expand-arrows-alt"></i> 120 m²</span>
+                                <span><i class="fas fa-home"></i> Private Garden</span>
+                                <span><i class="fas fa-users"></i> 6 Guests</span>
+                            </div>
+                            <div class="room-facilities">
+                                <span title="WiFi"><i class="fas fa-wifi"></i></span>
+                                <span title="AC"><i class="fas fa-snowflake"></i></span>
+                                <span title="Kitchen"><i class="fas fa-utensils"></i></span>
+                                <span title="Pool"><i class="fas fa-swimming-pool"></i></span>
+                                <span title="Parking"><i class="fas fa-parking"></i></span>
+                            </div>
+                            <a href="#booking" class="btn-room-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food & Dining Section -->
+    <section id="dining" class="section-padding section-dark">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">Culinary Excellence</p>
+                <h2 class="section-title">Food & <span class="text-gold">Dining</span></h2>
+                <p class="section-desc">Savor exquisite cuisines crafted by our master chefs — from sunrise breakfasts to moonlit dinners.</p>
+            </div>
+
+            <!-- Meal Tabs -->
+            <div class="dining-tabs scroll-reveal">
+                <ul class="nav nav-pills meal-tabs" id="diningTabs">
+                    <li class="nav-item"><a class="nav-link active" data-bs-toggle="pill" href="#breakfast"><i class="fas fa-coffee"></i> Breakfast</a></li>
+                    <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#lunch"><i class="fas fa-utensils"></i> Lunch</a></li>
+                    <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#snacks"><i class="fas fa-cookie-bite"></i> Snacks</a></li>
+                    <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#dinner"><i class="fas fa-wine-glass-alt"></i> Dinner</a></li>
+                </ul>
+            </div>
+
+            <div class="tab-content">
+                <!-- Breakfast -->
+                <div class="tab-pane fade show active" id="breakfast">
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card scroll-reveal">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/pancake-breakfast/400/300.jpg" alt="Pancakes">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:00 - 10:30 AM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Fluffy Pancakes</h4>
+                                    <p>Golden buttermilk pancakes with maple syrup, fresh berries, and whipped cream.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card scroll-reveal">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/eggs-benedict/400/300.jpg" alt="Eggs Benedict">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:00 - 10:30 AM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Eggs Benedict</h4>
+                                    <p>Poached eggs on English muffin with hollandaise sauce and smoked ham.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card scroll-reveal">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/fresh-fruits/400/300.jpg" alt="Fresh Fruits">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:00 - 10:30 AM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Fresh Fruit Bowl</h4>
+                                    <p>Seasonal tropical fruits with honey yogurt and granola topping.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card scroll-reveal">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/smoked-salmon/400/300.jpg" alt="Smoked Salmon">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:00 - 10:30 AM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Smoked Salmon</h4>
+                                    <p>Norwegian salmon with cream cheese, capers, and fresh dill on rye bread.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lunch -->
+                <div class="tab-pane fade" id="lunch">
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/grilled-fish/400/300.jpg" alt="Grilled Fish">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 12:00 - 3:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Grilled Sea Bass</h4>
+                                    <p>Freshly caught sea bass with lemon butter, asparagus, and mashed potatoes.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/pasta-lunch/400/300.jpg" alt="Pasta">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 12:00 - 3:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Truffle Pasta</h4>
+                                    <p>Handmade fettuccine with black truffle, parmesan, and wild mushrooms.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/chicken-steak/400/300.jpg" alt="Chicken Steak">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 12:00 - 3:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Chicken Steak</h4>
+                                    <p>Grilled chicken breast with peppercorn sauce, roasted vegetables, and rice.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/salad-gourmet/400/300.jpg" alt="Gourmet Salad">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 12:00 - 3:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Gourmet Salad</h4>
+                                    <p>Mixed greens with avocado, pomegranate, goat cheese, and balsamic vinaigrette.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks -->
+                <div class="tab-pane fade" id="snacks">
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/spring-rolls/400/300.jpg" alt="Spring Rolls">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 4:00 - 6:30 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Crispy Spring Rolls</h4>
+                                    <p>Crispy rolls stuffed with fresh vegetables and served with sweet chili sauce.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/bruschetta/400/300.jpg" alt="Bruschetta">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 4:00 - 6:30 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Classic Bruschetta</h4>
+                                    <p>Toasted bread topped with fresh tomatoes, basil, and extra virgin olive oil.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/chicken-wings/400/300.jpg" alt="Chicken Wings">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 4:00 - 6:30 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>BBQ Chicken Wings</h4>
+                                    <p>Smoky barbecue glazed wings with blue cheese dip and celery sticks.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/smoothie-bowl/400/300.jpg" alt="Smoothie">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 4:00 - 6:30 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Tropical Smoothie</h4>
+                                    <p>Mango, passion fruit, and coconut blend topped with chia seeds and granola.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dinner -->
+                <div class="tab-pane fade" id="dinner">
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/lobster-dinner/400/300.jpg" alt="Lobster">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:30 - 11:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Butter Lobster</h4>
+                                    <p>Whole lobster in garlic butter sauce with grilled asparagus and lemon risotto.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/lamb-chops/400/300.jpg" alt="Lamb Chops">
+                                    <span class="food-type nonveg">Non-Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:30 - 11:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Rosemary Lamb Chops</h4>
+                                    <p>Herb-crusted lamb chops with mint jelly, roasted potatoes, and glazed carrots.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/mushroom-risotto/400/300.jpg" alt="Risotto">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:30 - 11:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Mushroom Risotto</h4>
+                                    <p>Creamy arborio rice with porcini mushrooms, truffle oil, and aged parmesan.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="food-card glass-card">
+                                <div class="food-img-wrap">
+                                    <img src="https://picsum.photos/seed/chocolate-dessert/400/300.jpg" alt="Dessert">
+                                    <span class="food-type veg">Veg</span>
+                                    <span class="food-time"><i class="fas fa-clock"></i> 7:30 - 11:00 PM</span>
+                                </div>
+                                <div class="food-content">
+                                    <h4>Chocolate Fondant</h4>
+                                    <p>Warm chocolate lava cake with vanilla ice cream and raspberry coulis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">Reserve Your Stay</p>
+                <h2 class="section-title">Book Your <span class="text-gold">Paradise</span></h2>
+                <p class="section-desc">Fill in your details below and let us craft your perfect getaway.</p>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="booking-form-wrapper glass-card scroll-reveal">
+                        <form id="bookingForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-user"></i> Full Name</label>
+                                        <input type="text" class="form-control custom-input" id="bookName" placeholder="John Doe" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-envelope"></i> Email</label>
+                                        <input type="email" class="form-control custom-input" id="bookEmail" placeholder="john@example.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-phone"></i> Phone</label>
+                                        <input type="tel" class="form-control custom-input" id="bookPhone" placeholder="+91 98765 43210" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-users"></i> Number of Guests</label>
+                                        <select class="form-select custom-input" id="bookGuests">
+                                            <option value="1">1 Guest</option>
+                                            <option value="2" selected>2 Guests</option>
+                                            <option value="3">3 Guests</option>
+                                            <option value="4">4 Guests</option>
+                                            <option value="5">5 Guests</option>
+                                            <option value="6">6 Guests</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-bed"></i> Room Type</label>
+                                        <select class="form-select custom-input" id="bookRoomType">
+                                            <option value="4999">Tree House Room — ₹4,999/night</option>
+                                            <option value="6499">Luxury Room — ₹6,499/night</option>
+                                            <option value="3799">Cottage Stay — ₹3,799/night</option>
+                                            <option value="7999">Beach View Room — ₹7,999/night</option>
+                                            <option value="9999">Honeymoon Suite — ₹9,999/night</option>
+                                            <option value="12499">Family Villa — ₹12,499/night</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-calendar-check"></i> Check-in</label>
+                                        <input type="date" class="form-control custom-input" id="bookCheckIn" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-calendar-times"></i> Check-out</label>
+                                        <input type="date" class="form-control custom-input" id="bookCheckOut" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating-custom">
+                                        <label><i class="fas fa-comment-dots"></i> Special Requests</label>
+                                        <textarea class="form-control custom-input" id="bookRequests" rows="3" placeholder="Any special requirements..."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Price Summary -->
+                            <div class="price-summary" id="priceSummary">
+                                <div class="price-row">
+                                    <span>Room Rate</span>
+                                    <span id="summaryRate">₹0 / night</span>
+                                </div>
+                                <div class="price-row">
+                                    <span>Number of Nights</span>
+                                    <span id="summaryNights">0</span>
+                                </div>
+                                <div class="price-row">
+                                    <span>Subtotal</span>
+                                    <span id="summarySubtotal">₹0</span>
+                                </div>
+                                <div class="price-row">
+                                    <span>Taxes & Fees (18%)</span>
+                                    <span id="summaryTax">₹0</span>
+                                </div>
+                                <div class="price-row total">
+                                    <span>Total Amount</span>
+                                    <span id="summaryTotal">₹0</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn-book-now">
+                                <i class="fas fa-lock"></i> Proceed to Payment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Payment Section -->
+                <div class="col-lg-4">
+                    <div class="payment-wrapper glass-card scroll-reveal" id="paymentSection" style="display:none;">
+                        <h3 class="payment-title"><i class="fas fa-credit-card"></i> Payment</h3>
+
+                        <div class="payment-toggle">
+                            <button class="pay-toggle-btn active" data-pay="online">Online</button>
+                            <button class="pay-toggle-btn" data-pay="offline">Offline</button>
+                        </div>
+
+                        <!-- Online Payment -->
+                        <div class="payment-method-content" id="onlinePayment">
+                            <div class="pay-option" data-method="upi">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>UPI</span>
+                            </div>
+                            <div class="pay-option" data-method="gpay">
+                                <i class="fab fa-google-pay"></i>
+                                <span>Google Pay</span>
+                            </div>
+                            <div class="pay-option" data-method="phonepe">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>PhonePe</span>
+                            </div>
+                            <div class="pay-option" data-method="card">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Card</span>
+                            </div>
+
+                            <div class="card-details-form" id="cardDetailsForm" style="display:none;">
+                                <input type="text" class="form-control custom-input" placeholder="Card Number" maxlength="19">
+                                <div class="row g-2">
+                                    <div class="col-6"><input type="text" class="form-control custom-input" placeholder="MM/YY" maxlength="5"></div>
+                                    <div class="col-6"><input type="text" class="form-control custom-input" placeholder="CVV" maxlength="3"></div>
+                                </div>
+                                <input type="text" class="form-control custom-input" placeholder="Cardholder Name">
+                            </div>
+
+                            <div class="upi-details-form" id="upiDetailsForm" style="display:none;">
+                                <input type="text" class="form-control custom-input" placeholder="Enter UPI ID (e.g., name@upi)">
+                            </div>
+                        </div>
+
+                        <!-- Offline Payment -->
+                        <div class="payment-method-content" id="offlinePayment" style="display:none;">
+                            <div class="pay-option" data-method="cash">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>Cash at Resort</span>
+                            </div>
+                            <div class="pay-option" data-method="bank">
+                                <i class="fas fa-university"></i>
+                                <span>Bank Transfer</span>
+                            </div>
+                            <div class="bank-details" id="bankDetails" style="display:none;">
+                                <p><strong>Bank:</strong> Aurum Resorts Corp Bank</p>
+                                <p><strong>Account:</strong> 1234 5678 9012 3456</p>
+                                <p><strong>IFSC:</strong> CORP0001234</p>
+                            </div>
+                        </div>
+
+                        <!-- Upload Screenshot -->
+                        <div class="screenshot-upload">
+                            <label class="upload-label">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Upload Payment Screenshot</span>
+                                <input type="file" id="payScreenshot" accept="image/*" hidden>
+                            </label>
+                            <div class="screenshot-preview" id="screenshotPreview"></div>
+                        </div>
+
+                        <!-- Payment Status -->
+                        <div class="payment-status" id="paymentStatus">
+                            <div class="status-icon pending"><i class="fas fa-clock"></i></div>
+                            <span>Payment Pending</span>
+                        </div>
+
+                        <button class="btn-confirm-payment" id="confirmPaymentBtn">
+                            <i class="fas fa-check-circle"></i> Confirm Booking
+                        </button>
+                    </div>
+
+                    <!-- Booking Info Card (shown before payment) -->
+                    <div class="booking-info-card glass-card scroll-reveal" id="bookingInfoCard">
+                        <div class="info-icon"><i class="fas fa-info-circle"></i></div>
+                        <h4>Booking Information</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Free cancellation up to 48 hours before check-in</li>
+                            <li><i class="fas fa-check"></i> Complimentary breakfast included</li>
+                            <li><i class="fas fa-check"></i> Free WiFi & parking</li>
+                            <li><i class="fas fa-check"></i> Access to all resort facilities</li>
+                            <li><i class="fas fa-check"></i> Welcome drink on arrival</li>
+                            <li><i class="fas fa-check"></i> 18% GST applicable on all bookings</li>
+                        </ul>
+                        <div class="info-callout">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <p>Need Help?</p>
+                                <span>+91 98765 43210</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section-padding section-dark">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">World-Class Amenities</p>
+                <h2 class="section-title">Resort <span class="text-gold">Facilities</span></h2>
+                <p class="section-desc">Everything you need for a perfect vacation, all within the resort grounds.</p>
+            </div>
+
+            <div class="facilities-grid">
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-wifi"></i></div>
+                    <h4>Free WiFi</h4>
+                    <p>High-speed internet access throughout the resort</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-swimming-pool"></i></div>
+                    <h4>Swimming Pool</h4>
+                    <p>Infinity pool with stunning ocean views</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-fire"></i></div>
+                    <h4>Camp Fire</h4>
+                    <p>Evening bonfire with music and marshmallows</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h4>Gym</h4>
+                    <p>State-of-the-art fitness center open 24/7</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-spa"></i></div>
+                    <h4>Spa</h4>
+                    <p>Luxurious treatments and wellness therapies</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-coffee"></i></div>
+                    <h4>Free Breakfast</h4>
+                    <p>Complimentary gourmet breakfast every morning</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-parking"></i></div>
+                    <h4>Parking</h4>
+                    <p>Free secure parking for all guests</p>
+                </div>
+                <div class="facility-card glass-card scroll-reveal">
+                    <div class="facility-icon"><i class="fas fa-mountain"></i></div>
+                    <h4>Mountain View</h4>
+                    <p>Breathtaking views of the Western Ghats</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">Visual Stories</p>
+                <h2 class="section-title">Our <span class="text-gold">Gallery</span></h2>
+                <p class="section-desc">A glimpse into the beauty that awaits you at Aurum Resorts.</p>
+            </div>
+
+            <div class="gallery-masonry scroll-reveal">
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="0">
+                    <img src="https://picsum.photos/seed/gallery-resort1/600/800.jpg" alt="Resort View">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="1">
+                    <img src="https://picsum.photos/seed/gallery-pool2/600/400.jpg" alt="Pool">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="2">
+                    <img src="https://picsum.photos/seed/gallery-spa3/600/600.jpg" alt="Spa">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="3">
+                    <img src="https://picsum.photos/seed/gallery-dining4/600/450.jpg" alt="Dining">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="4">
+                    <img src="https://picsum.photos/seed/gallery-sunset5/600/700.jpg" alt="Sunset">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="5">
+                    <img src="https://picsum.photos/seed/gallery-room6/600/500.jpg" alt="Room">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="6">
+                    <img src="https://picsum.photos/seed/gallery-beach7/600/650.jpg" alt="Beach">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal" data-index="7">
+                    <img src="https://picsum.photos/seed/gallery-nature8/600/400.jpg" alt="Nature">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery Modal / Lightbox -->
+        <div class="modal fade" id="galleryModal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content gallery-modal-content">
+                    <button type="button" class="btn-close gallery-close" data-bs-dismiss="modal"></button>
+                    <img src="" alt="Gallery" id="galleryModalImg" class="gallery-modal-img">
+                    <button class="gallery-nav prev" id="galleryPrev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-nav next" id="galleryNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding section-dark">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">Guest Experiences</p>
+                <h2 class="section-title">What Our <span class="text-gold">Guests</span> Say</h2>
+            </div>
+
+            <div class="testimonials-slider scroll-reveal">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"An absolutely magical experience! The tree house was beyond our expectations. Waking up to birdsong and the forest view was a dream come true."</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/person1/100/100.jpg" alt="Sarah">
+                            <div>
+                                <h5>Sarah Mitchell</h5>
+                                <span>London, UK</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"The honeymoon suite was pure luxury. Private jacuzzi, ocean view, and the most attentive staff we've ever encountered. Truly world-class!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/person2/100/100.jpg" alt="Raj">
+                            <div>
+                                <h5>Raj & Priya Sharma</h5>
+                                <span>Mumbai, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Perfect family vacation! The kids loved the pool and campfire activities while we enjoyed the spa. The food was exceptional at every meal."</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/person3/100/100.jpg" alt="David">
+                            <div>
+                                <h5>David Chen</h5>
+                                <span>Singapore</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"This resort redefines luxury. The attention to detail in every aspect — from the room decor to the gourmet dining — is simply outstanding."</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/person4/100/100.jpg" alt="Emma">
+                            <div>
+                                <h5>Emma Wilson</h5>
+                                <span>New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"A serene escape from city life. The cottage stay was cozy and authentic. Only wish the WiFi was slightly faster, but the nature more than compensates!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/person5/100/100.jpg" alt="Aiko">
+                            <div>
+                                <h5>Aiko Tanaka</h5>
+                                <span>Tokyo, Japan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="test-btn" id="testPrev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="test-dots" id="testDots"></div>
+                    <button class="test-btn" id="testNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-subtitle">Get In Touch</p>
+                <h2 class="section-title">Contact <span class="text-gold">Us</span></h2>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="contact-form-wrapper glass-card scroll-reveal">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control custom-input" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control custom-input" placeholder="Your Email" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="text" class="form-control custom-input" placeholder="Subject">
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control custom-input" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn-send-message">
+                                        <i class="fas fa-paper-plane"></i> Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-info scroll-reveal">
+                        <div class="map-wrapper glass-card">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12553.888!2d74.4!3d15.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTXCsDU0JzAwLjAiTiA3NMKwMjQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1" width="100%" height="250" style="border:0; border-radius:12px;" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="contact-details-grid">
+                            <div class="contact-detail-card glass-card">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h5>Location</h5>
+                                    <p>Aurum Resort, Agonda Beach Road,<br>Goa 403702, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card glass-card">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h5>Email</h5>
+                                    <p>reservations@aurumresorts.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card glass-card">
+                                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h5>Phone</h5>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card glass-card">
+                                <div class="contact-icon"><i class="fas fa-share-alt"></i></div>
+                                <div>
+                                    <h5>Follow Us</h5>
+                                    <div class="social-links-inline">
+                                        <a href="#"><i class="fab fa-instagram"></i></a>
+                                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="#"><i class="fab fa-twitter"></i></a>
+                                        <a href="#"><i class="fab fa-youtube"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <span class="brand-icon"><i class="fas fa-gem"></i></span>
+                        <span class="brand-text">AURUM<span class="brand-sub">RESORTS</span></span>
+                    </div>
+                    <p class="footer-desc">Experience luxury redefined. Nestled between the mountains and the sea, Aurum Resorts offers an unforgettable escape into nature's embrace.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#dining">Dining</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Room Types</h5>
+                    <ul class="footer-links">
+                        <li><a href="#rooms">Tree House</a></li>
+                        <li><a href="#rooms">Luxury Room</a></li>
+                        <li><a href="#rooms">Cottage Stay</a></li>
+                        <li><a href="#rooms">Beach View</a></li>
+                        <li><a href="#rooms">Honeymoon Suite</a></li>
+                        <li><a href="#rooms">Family Villa</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Newsletter</h5>
+                    <p class="newsletter-desc">Subscribe to receive exclusive offers, travel tips, and resort updates.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" class="form-control" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aurum Resorts. All rights reserved. Crafted with <i class="fas fa-heart text-gold"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="modal fade" id="confirmationModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content confirm-modal-content">
+                <div class="confirm-icon"><i class="fas fa-check-circle"></i></div>
+                <h3>Booking Confirmed!</h3>
+                <p>Your reservation has been successfully placed. A confirmation email will be sent shortly.</p>
+                <div class="confirm-details" id="confirmDetails"></div>
+                <button class="btn-book-now" data-bs-dismiss="modal" style="width:100%;">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Book Now Button (Mobile) -->
+    <a href="#booking" class="sticky-book-btn" id="stickyBookBtn">
+        <i class="fas fa-calendar-check"></i> Book Now
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
